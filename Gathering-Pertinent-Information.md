@@ -1,4 +1,4 @@
-|SlNo.|Mechanical Components|Electronic Components|Working Principle|Referrence Links|
+|SlNo.|Electrical Components|Mechanical Components|Working Principle|Referrence Links|
 |-----|---------------------|---------------------|-----------------|----------------|
-|1|Motors|Battery|Electrical to Mechanical Energy||
-|2|Cardboards|
+|1|Battery|Motors|Electrical to Mechanical Energy||
+|2|Servo Motors|
