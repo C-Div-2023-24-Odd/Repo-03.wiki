@@ -51,7 +51,6 @@ Problem Definition Version 1.1:-
 Design a semi-automatic sweet-making machine that makes different flavoured sweet-corns following a simple set of steps, also being user-friendly and easy to operate.
 
 (3.4) IDENTIFY CONSTRAINTS
-|------------------------|
 |Sl.No.|Constraints|
 |------|-----------|
 |1|Medium sized corn cups must be used|
