@@ -80,8 +80,6 @@ Design a semi-automatic sweet-corn making machine that is easy to operate, light
 
 Problem Definition Version 1.3:-
 |------------------------------|
- 
-
 
 
 
