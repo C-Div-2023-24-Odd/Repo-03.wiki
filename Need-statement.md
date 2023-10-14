@@ -8,7 +8,7 @@
 |4|Size of the corn cups|Medium|Constraint|
 |5|Machine should be user friendly|Yes|Objective|
 |6|Extra features expected?|Must have the indication after the completion of the snack|Function|
-|7|Duration of completion of corn making per head|2 minutes|Constriant|
+|7|Duration of completion of corn making per cup|2 minutes|Constriant|
 |8|Materials to be used|must be non toxic i.e food grade material and light weighted|Objective|
 |9|Serving should be done by machine?|Yes|Objective|
 |10|Battery operated or rechargeable|Battery operated|Objective|
@@ -23,6 +23,8 @@
 |19|Play music in the background while snack preparation?|No|Function|
 |20|Automatic internal cleaning?|Not needed|Function|
 |21|Size of the Machine|2 cubic feet|Constraint|
+|22|Budget|4000-5000rs|Constraint|
+|23|Nummber of flavours|Minimum 2 flavours|Constraint|
 
 (3.2) BASIC SURVEY AND REQUIREMENTS
 |Sl.No.|Observation from Surveys|Requirements|
@@ -45,10 +47,28 @@
 |7|Machine should be user friendly|
  
 Problem Definition Version 1.1:-
-Design a 
+|------------------------------|
+Design a semi-automatic sweet-making machine that makes different flavoured sweet-corns following a simple set of steps, also being user-friendly and easy to operate.
 
+(3.4) IDENTIFY CONSTRAINTS
+|------------------------|
+|Sl.No.|Constraints|
+|1|Size of the machine must be 2-cubic feet|
+|2|Machine must be light-weighted|
+|3|Medium sized corn cups must be used|
+|4|Complete sweet corn making within 2 minutes|
+|5|Machine should work for at least 2 hours|
+|6|Entire must be built-up within the budget of 4000-5000rs|
+|7|Machine must have warranty period of 1 year|
+|8|It must make a at least 2 flavoured sweet-corns|
 
+Problem Definition Version 1.2:-
+|------------------------------|
+Design a semi-automatic sweet-corn making machine that is easy to operate, light weighted and portable. Machine should of 2-cubic feet dimensions, must complete the corn making must complete within 2 minutes of time interval and work for 2 hours minimum efficiently. Budget should not exceed 5000rs and should come with a 1 year warranty.
 
+(3.5) ESTABLISH FUNCTIONS
+|-----------------------|
+ 
 
 
 
