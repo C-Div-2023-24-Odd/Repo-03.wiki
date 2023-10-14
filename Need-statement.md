@@ -37,7 +37,6 @@
 
 (3.3) IDENTIFYING CLIENT'S OBJECTIVES
 |Sl.No.|Objectives|
-|------|----------| 
 |1|Machine should be semi-automatic|
 |2|Machine must be easy to carry|
 |3|Machine should be battery operated|
@@ -68,7 +67,6 @@ Problem Definition Version 1.2:-
 Design a semi-automatic sweet-corn making machine that is easy to operate, light weighted and portable. Machine should of 2-cubic feet dimensions, must complete the corn making must complete within 2 minutes of time interval and work for 2 hours minimum efficiently. Budget should not exceed 5000rs and should come with a 1 year warranty.
 
 (3.5) ESTABLISH FUNCTIONS
-|-----------------------|
 |Sl.No.|Functions|
 |------|---------|
 |1||
