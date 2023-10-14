@@ -11,7 +11,7 @@ A food and beverage outlet prepares multi flavoured sweet-corns. Since the incre
 |3|Maximum weight of the machine|less then 3kg|Constraint|
 |4|Size of the corn cups|Medium|Constraint|
 |5|Machine should be user friendly|Yes|Objective|
-|6|Extra features expected?|Must have the indication after the completion of the snack|Function|
+|6|Extra features expected?|Must have the indication after the completion of the snack|objective|
 |7|Duration of completion of corn making per cup|2 minutes|Constriant|
 |8|Materials to be used|must be non toxic i.e food grade material and light weighted|Objective|
 |9|Serving should be done by machine?|Yes|Objective|
