@@ -1,10 +1,11 @@
-Need Statement:-
+**Need Statement**
 |--------------|
 A food and beverage outlet prepares multi flavoured sweet-corns. Since the increasing demand among the masses they decided to switch a semi-automated sweet making machine that can prepare multi-flavoured sweet-corns for their customers.
 
 **QUICK SNACK MAKER MACHINE**
-(3.1) QUESTION & ANSWER
-|SI.NO|QUESTIONS|ANSWER|OBJECTIVE/FUNCTION/CONSTRIANT|
+
+(3.1) QUESTION & ANSWERS
+|SI.NO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRIANT|
 |-----|---------|------|-----------------------------|
 |1|Should the machine be automatic or manual?|Machine should be semi automatic|Objective|
 |2|Machine should be fixed or portable|Portable|Objective|
@@ -28,9 +29,10 @@ A food and beverage outlet prepares multi flavoured sweet-corns. Since the incre
 |20|Automatic internal cleaning?|Not needed|Function|
 |21|Size of the Machine|2 cubic feet|Constraint|
 |22|Budget|Less than 3000rs|Constraint|
-|23|Nummber of flavours|Minimum 2 flavours|Constraint|
+|23|Number of flavours|Minimum 2 flavours|Constraint|
 
 (3.2) BASIC SURVEY AND REQUIREMENTS
+
 |Sl.No.|Observation from Surveys|Requirements|
 |------|------------------------|------------|
 |1|Material used in machine making|Must be hygienic and food grade quality|
@@ -40,6 +42,7 @@ A food and beverage outlet prepares multi flavoured sweet-corns. Since the incre
 |5|Cost|Machine should be ready within minimum cost|
 
 (3.3) IDENTIFYING CLIENT'S OBJECTIVES
+
 |Sl.No.|Objectives|
 |------|----------|
 |1|Machine should be semi-automatic|
@@ -50,11 +53,12 @@ A food and beverage outlet prepares multi flavoured sweet-corns. Since the incre
 |6|It must be made from food-grade material|
 |7|Machine should be user friendly|
  
-Problem Definition Version 1.1:-
+Problem Definition Version 1.1
 |------------------------------|
-Design a semi-automatic sweet-making machine that makes different flavoured sweet-corns following a simple set of steps, also being user-friendly and easy to operate.
+Design a semi-automatic sweet-making machine that makes different flavoured sweet-corns following a simple set of steps, also user-friendly and easy to operate.
 
 (3.4) IDENTIFY CONSTRAINTS
+
 |Sl.No.|Constraints|
 |------|-----------|
 |1|Medium sized corn cups must be used|
@@ -63,28 +67,30 @@ Design a semi-automatic sweet-making machine that makes different flavoured swee
 |4|It should work nearly 2 hours|
 |5|Entire machine must be built-up within 3000rs|
 |6|Dimensions of the machine must be of 2-cubic feet|
-|7|It should serve a minimum of 2 flavours|
-|8|It should come with a 1 year warranty|
+|7|It should serve minimum of 2 flavours|
+|8|Machine warranty must be 1 year|
 
-Problem Definition Version 1.2:-
+Problem Definition Version 1.2
 |------------------------------|
-Design a semi-automatic sweet-corn making machine that is easy to operate, light weighted and portable. Machine should of 2-cubic feet dimensions, must complete the corn making must complete within 2 minutes of time interval and work for 2 hours minimum efficiently. Budget should not exceed 5000rs and should come with a 1 year warranty.
+Design a semi-automatic sweet-corn making machine that is easy to operate, light weighted and portable.Dimensions of the machine should be 2-cubic feet ,must complete the corn making within 2 minutes of time and should work continuosly for 2 hours. Budget should not exceed 5000rupees and warranty of the machine should be 1 year.
 
 (3.5) ESTABLISH FUNCTIONS
 |Sl.No.|Functions|
 |------|---------|
-|1|Machine must indicate once snack making is done|
+|1|Indication by machine after the completion of snack making process|
 |2|It must have buttons to operate|
-|3|Store the steamed corns|
+|3|Storage for steamed corns|
 |4|Display the level of ingredients to the user|
 |5|Movement of the cup on the machine|
 |6|Placing of the cup|
 |7|Cup removal of the machine|
 |8|Adding corns and other ingredients into the cup|
+|9|Stirring the ingredients and the corn added|
+|10|Serving the prepared snack|
 
-Problem Definition Version 1.3:-
+Problem Definition Version 1.3
 |------------------------------|
-Design a semi-automatic sweet-corn making machine, which is able to do accurate and hygienic snack making process following a simple set of steps, it must be portable and user friendly. The weight of the machine should be less than 3kg and must be able to complete the snack within 2 minutes. The maximum budget for making the machine should be 3000rs. Material used in the machine must be non-toxic i.e., food grade quality and should be light weighted. It should work continuosly for a minimum of 2 hours. It should indicate the user through light indication after the snack is ready. There should at least 2 flavours of the corn. It should be battery operated. Buttons facility to ON/OFF the machine. Serving must be done by the machine. Menu must be displayed. Tissues and spoons availability. Storage area for the steamed corns and other ingredients must seperately allocated. Size of the cups must be small/medium.
+Design a semi-automatic sweet-corn making machine, which is able to do accurate and hygienic snack making process following a simple set of steps, it must be portable and user friendly. The weight of the machine should be less than 3kg and must be able to complete the snack within 2 minutes. The maximum budget for making the machine should be 3000rs. Material used in the machine must be non-toxic i.e., food grade quality and should be light weighted. It should work continuosly for a minimum of 2 hours. It should indicate the user through light indication after the snack is ready. There should at least 2 flavours of the corn. It should be battery operated. Buttons facility to ON/OFF the machine. Serving must be done by the machine. Menu must be displayed. Tissues and spoons availability. Storage area for the steamed corns and other ingredients must be allocated separately.Size of the cups must be medium.
     
 
 
