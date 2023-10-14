@@ -53,6 +53,7 @@ Design a semi-automatic sweet-making machine that makes different flavoured swee
 (3.4) IDENTIFY CONSTRAINTS
 |------------------------|
 |Sl.No.|Constraints|
+|------|-----------|
 |1|Size of the machine must be 2-cubic feet|
 |2|Machine must be light-weighted|
 |3|Medium sized corn cups must be used|
