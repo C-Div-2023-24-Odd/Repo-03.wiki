@@ -20,7 +20,7 @@ A food and beverage outlet prepares multi flavoured sweet-corns. Since the incre
 |11|Maximum duration for the machine to work continuosly|2 to 3 hours|Constraint|
 |12|Touch screen or buttons|Buttons|Function|
 |13|Storage for steamed corn|Yes|Function|
-|14|Tissues and spoons avialiability|Yes|Objective|
+|14|Tissues and spoons availiability|Yes|Objective|
 |15|Indication should be beep/vibrate/light indicator?|Light indication|Function|
 |16|Any apps needed to control the machine?|No|Objective|
 |17|Machine warranty| 1 year|Constriant|
