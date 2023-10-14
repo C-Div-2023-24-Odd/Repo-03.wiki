@@ -37,6 +37,7 @@
 
 (3.3) IDENTIFYING CLIENT'S OBJECTIVES
 |Sl.No.|Objectives|
+|------|----------|
 |1|Machine should be semi-automatic|
 |2|Machine must be easy to carry|
 |3|Machine should be battery operated|
