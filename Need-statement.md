@@ -69,7 +69,18 @@ Design a semi-automatic sweet-corn making machine that is easy to operate, light
 (3.5) ESTABLISH FUNCTIONS
 |Sl.No.|Functions|
 |------|---------|
-|1||
+|1|Machine must indicate once snack making is done|
+|2|It must have buttons to operate|
+|3|Store the steamed corns|
+|4|Display the level of ingredients to the user|
+|5|Movement of the cup on the machine|
+|6|Placing of the cup|
+|7|Cup removal of the machine|
+|8|Adding corns and other ingredients into the cup|
+
+Problem Definition Version 1.3:-
+|------------------------------|
+ 
 
 
 
