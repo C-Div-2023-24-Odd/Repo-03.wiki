@@ -54,14 +54,14 @@ Design a semi-automatic sweet-making machine that makes different flavoured swee
 |------------------------|
 |Sl.No.|Constraints|
 |------|-----------|
-|1|Size of the machine must be 2-cubic feet|
-|2|Machine must be light-weighted|
-|3|Medium sized corn cups must be used|
-|4|Complete sweet corn making within 2 minutes|
-|5|Machine should work for at least 2 hours|
-|6|Entire must be built-up within the budget of 4000-5000rs|
-|7|Machine must have warranty period of 1 year|
-|8|It must make a at least 2 flavoured sweet-corns|
+|1|Medium sized corn cups must be used|
+|2|Machine must weigh less than 4 kg|
+|3|It should complete entire snack making process within 2 minutes|
+|4|It should work nearly 2 hours|
+|5|Entire machine must be built-up within 5000rs|
+|6|Dimensions of the machine must be of 2-cubic feet|
+|7|It should serve a minimum of 2 flavours|
+|8|It should come with a 1 year warranty|
 
 Problem Definition Version 1.2:-
 |------------------------------|
