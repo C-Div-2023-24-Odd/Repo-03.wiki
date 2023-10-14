@@ -1,10 +1,14 @@
+Need Statement:-
+|--------------|
+A food and beverage outlet prepares multi flavoured sweet-corns. Since the increasing demand among the masses they decided to switch a semi-automated sweet making machine that can prepare multi-flavoured sweet-corns for their customers.
+
 **QUICK SNACK MAKER MACHINE**
 (3.1) QUESTION & ANSWER
 |SI.NO|QUESTIONS|ANSWER|OBJECTIVE/FUNCTION/CONSTRIANT|
 |-----|---------|------|-----------------------------|
 |1|Should the machine be automatic or manual?|Machine should be semi automatic|Objective|
 |2|Machine should be fixed or portable|Portable|Objective|
-|3|Maximum weight of the machine|less then 4kg|Constraint|
+|3|Maximum weight of the machine|less then 3kg|Constraint|
 |4|Size of the corn cups|Medium|Constraint|
 |5|Machine should be user friendly|Yes|Objective|
 |6|Extra features expected?|Must have the indication after the completion of the snack|Function|
@@ -23,7 +27,7 @@
 |19|Play music in the background while snack preparation?|No|Function|
 |20|Automatic internal cleaning?|Not needed|Function|
 |21|Size of the Machine|2 cubic feet|Constraint|
-|22|Budget|4000-5000rs|Constraint|
+|22|Budget|Less than 3000rs|Constraint|
 |23|Nummber of flavours|Minimum 2 flavours|Constraint|
 
 (3.2) BASIC SURVEY AND REQUIREMENTS
@@ -54,10 +58,10 @@ Design a semi-automatic sweet-making machine that makes different flavoured swee
 |Sl.No.|Constraints|
 |------|-----------|
 |1|Medium sized corn cups must be used|
-|2|Machine must weigh less than 4 kg|
+|2|Machine must weigh less than 3 kg|
 |3|It should complete entire snack making process within 2 minutes|
 |4|It should work nearly 2 hours|
-|5|Entire machine must be built-up within 5000rs|
+|5|Entire machine must be built-up within 3000rs|
 |6|Dimensions of the machine must be of 2-cubic feet|
 |7|It should serve a minimum of 2 flavours|
 |8|It should come with a 1 year warranty|
@@ -80,7 +84,8 @@ Design a semi-automatic sweet-corn making machine that is easy to operate, light
 
 Problem Definition Version 1.3:-
 |------------------------------|
-
+Design a semi-automatic sweet-corn making machine, which is able to do accurate and hygienic snack making process following a simple set of steps, it must be portable and user friendly. The weight of the machine should be less than 3kg and must be able to complete the snack within 2 minutes. The maximum budget for making the machine should be 3000rs. Material used in the machine must be non-toxic i.e., food grade quality and should be light weighted. It should work continuosly for a minimum of 2 hours. It should indicate the user through light indication after the snack is ready. There should at least 2 flavours of the corn. It should be battery operated. Buttons facility to ON/OFF the machine. Serving must be done by the machine. Menu must be displayed. Tissues and spoons availability. Storage area for the steamed corns and other ingredients must seperately allocated. Size of the cups must be small/medium.
+    
 
 
 
