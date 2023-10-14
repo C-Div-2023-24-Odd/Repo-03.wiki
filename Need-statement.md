@@ -1,4 +1,5 @@
 **QUICK SNACK MAKER MACHINE**
+|---------------------------|
 (3.1) QUESTION & ANSWER
 |SI.NO|QUESTIONS|ANSWER|OBJECTIVE/FUNCTION/CONSTRIANT|
 |-----|---------|------|-----------------------------|
