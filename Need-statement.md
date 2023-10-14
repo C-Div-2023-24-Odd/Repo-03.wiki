@@ -69,9 +69,9 @@ Design a semi-automatic sweet-corn making machine that is easy to operate, light
 
 (3.5) ESTABLISH FUNCTIONS
 |-----------------------|
-|Sl.No.||Functions|
-|------||---------|
-|1||Hello|
+|Sl.No.|Functions|
+|------|---------|
+|1||
 
 
 
