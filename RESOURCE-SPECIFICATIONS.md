@@ -3,11 +3,11 @@
 **To find the Mass of the mild steel(Ms)**
  i.e M1
 
-length(l)=3.9cm=0.039m
+length(l)=cm=m
 
-bredth(b)=3.9cm=0.039m
+bredth(b)=cm=m
 
-height(h)=3.2cm=0.032m
+height(h)=cm=m
 
 
 
@@ -16,7 +16,7 @@ height(h)=3.2cm=0.032m
 
 **V=l*b*h**
 
-V=(0.039)*(0.039)*(0.032)
+V=()*()*()
 
 V=
 
@@ -37,16 +37,16 @@ M1=
 
 i.e M2
 
-length(l)=3cm=0.03m
+length(l)=cm=m
 
-bredth(b)=0.5cm=0.005m
+bredth(b)=cm=m
 
-height(h)=4cm=0.04m
+height(h)=cm=m
 
 
 **V=l*b*h**
 
-V=(0.03m)*(0.005m)*(0.04m)
+V=(m)*(m)*(m)
 
 V=
 
@@ -64,16 +64,16 @@ M2=
 **To find the mass of the short link**
 i.e M3
 
-length(l)=10.7cm=0.105m
+length(l)=cm=m
 
-bredth(b)=1.8cm=0.018m
+bredth(b)=cm=m
 
-height(h)=0.2cm=0.002m
+height(h)=cm=m
 
 **V=l*b*h**
 
 
-V=(0.105m)*(0.018m)*(0.002m)
+V=(m)*(m)*(m)
 
 V=
 
@@ -90,16 +90,16 @@ M3=
 **To find the mass of the long link**
 i.e M4
 
-length(l)=20.8cm=0.208m
+length(l)=cm=m
 
-bredth(b)=1.8cm=0.018m
+bredth(b)=cm=m
 
-height(h)=0.2c4m=0.004m
+height(h)=cm=m
 
 **V=l*b*h**
 
 
-V=(0.208m)*(0.018m)*(0.004m)
+V=(m)*(m)*(m)
 
 V=
 
